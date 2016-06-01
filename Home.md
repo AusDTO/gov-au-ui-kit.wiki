@@ -16,7 +16,7 @@ This applies in particular to classes.
 
 ## Structure
 
-The structure is related to both *item naming* and the information architecture of the forthcoming Design Guide (which documents this `ui-core`).
+The structure is related to both *item naming* and the information architecture of the forthcoming Design Guide (which documents this `ui-kit`).
 
 Pascal proposes:
 
